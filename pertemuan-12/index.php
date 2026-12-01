@@ -18,6 +18,7 @@ if (!$hasil) {
   die("Kueri SELECT gagal dijalankan.");
 }
 
+$errors = [];
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
 $nama = trim((string) ($_POST["nama"] ?? "")); 
 $email = trim((string) ($_POST["email"] ?? "")); 
