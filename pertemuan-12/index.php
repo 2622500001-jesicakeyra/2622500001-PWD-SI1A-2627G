@@ -95,6 +95,15 @@ $_SESSION["form_data"] = [
 $minat = implode(", ", $minatValid);
 
 $sqlInsert = "INSERT INTO tbl_kontak_2622500001 (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan) VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
+$stmt = mysqli_prepare($koneksi, $sqlInsert);
+if ($stmt) {
+
+} else {
+  $_SESSION["form_errors"] = ["Kueri penyimpanan data gagal disiapkan."];
+
+  $_SESSION["old_input"] = $oldInput;
+  unset($_SESSION["status_validasi"]);
+}
 
     header("Location: index.php#contact");
     exit;
