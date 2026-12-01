@@ -11,3 +11,4 @@ menguji validasi dan normalisasi data formulir P12
 menentukan kueri INSERT data kontak P12
 menyiapkan statment INSERT menggunakan mysqil_prepare
 mengikat parameter kueri INSERT menggunakan MySQLi
+menjalankan kueri INSERT menggunakan MySQLi

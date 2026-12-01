@@ -92,10 +92,17 @@ $_SESSION["form_data"] = [
     "pesan" => $pesan,
 ];
 
+if (count($errors) > 0) {
+    $_SESSION["form_errors"] = $errors;
+    $_SESSION["old_input"] = $oldInput;
+    unset($_SESSION["status_validasi"]);
+} else {
 $minat = implode(", ", $minatValid);
 
 $sqlInsert = "INSERT INTO tbl_kontak_2622500001 (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan) VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
+
 $stmt = mysqli_prepare($koneksi, $sqlInsert);
+
 if ($stmt) {
   mysqli_stmt_bind_param(
     $stmt, 
@@ -109,15 +116,23 @@ if ($stmt) {
     $prodi, 
     $pesan
   );
+
+  if (mysqli_stmt_execute($stmt)) {
+    $_SESSION["form_validasi"] = "Data berhasil disimpan ke database.";
+
+    unset($_SESSION["form_errors"]);
+    unset($_SESSION["old_input"]);
 } else {
-  $_SESSION["form_errors"] = ["Kueri penyimpanan data gagal disiapkan."];
+  $_SESSION["form_errors"] = ["Data gagal disimpan ke database."];
 
   $_SESSION["old_input"] = $oldInput;
   unset($_SESSION["status_validasi"]);
 }
+}
 
     header("Location: index.php#contact");
     exit;
+}
 }
 
 $nim = "2622500001";
@@ -130,7 +145,7 @@ $statusAktif = true;
 $catatanTambahan = null;
 
 const NAMA_MATA_KULIAH = "Pemrograman Web Dasar";
-const PROFIL_GITHUB = "2622500015";
+const PROFIL_GITHUB = "2622500001";
 
 $batasSemester = 8;
 $sisaSemester = $batasSemester - $semester;
