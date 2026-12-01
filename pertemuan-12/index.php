@@ -20,17 +20,23 @@ if (!$hasil) {
 
 $errors = [];
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
-$nama = is_string($_POST["nama"] ?? "") ? trim($_POST["nama"]) : "";
-$email = is_string($_POST["email"] ?? "") ? trim($_POST["email"]) : "";
-$semesterForm = is_string($_POST["semester"] ?? "") ? trim($_POST["semester"]) : "";
-$tanggal = is_string($_POST["tanggal"] ?? "") ? trim($_POST["tanggal"]) : "";
-$jenisPesan = is_string($_POST["jenis_pesan"] ?? "") ? trim($_POST["jenis_pesan"]) : "";
-$prodi = is_string($_POST["prodi"] ?? "") ? trim($_POST["prodi"]) : "";
-$pesan = is_string($_POST["pesan"] ?? "") ? trim($_POST["pesan"]) : "";
+$nama = is_string($_POST["nama"] ?? null) ? trim($_POST["nama"]) : "";
+$email = is_string($_POST["email"] ?? null) ? trim($_POST["email"]) : "";
+$semesterForm = is_string($_POST["semester"] ?? null) ? trim($_POST["semester"]) : "";
+$tanggal = is_string($_POST["tanggal"] ?? null) ? trim($_POST["tanggal"]) : "";
+$jenisPesan = is_string($_POST["jenis_pesan"] ?? null) ? trim($_POST["jenis_pesan"]) : "";
+$prodi = is_string($_POST["prodi"] ?? null) ? trim($_POST["prodi"]) : "";
+$pesan = is_string($_POST["pesan"] ?? null) ? trim($_POST["pesan"]) : "";
 
-$minat = $_POST["minat"] ?? [];
-if (!is_array($minat)) {
-    $minat = [];
+$minatInput = $_POST["minat"] ?? [];
+$minatValid = [];
+
+if (!is_array($minatInput)) {
+    foreach ($minatInput as $pilihan) {
+        if (is_string($pilihan) && in_array($pilihan, ["HTML", "CSS"], true)) {
+            $minatValid[] = $pilihan;
+        }
+    }
 }
 
 if (empty($nama) < 3 || strlen($nama) > 50) {
@@ -63,6 +69,10 @@ if (!in_array($jenisPesan, ["pertanyaan", "saran"], true)) {
     $errors[] = "Jenis pesan tidak valid.";
 }
 
+if (count($minatValid) === 0) {
+    $errors[] = "Pilih minimal satu topik yang diminati.";
+}
+
 if (!in_array($prodi, ["SI", "TI"], true)) {
     $errors[] = "Program studi tidak valid.";
 }
@@ -81,6 +91,8 @@ $_SESSION["form_data"] = [
     "prodi" => $prodi,
     "pesan" => $pesan,
 ];
+
+$minat = implode(", ", $minatValid);
 
     header("Location: index.php#contact");
     exit;
