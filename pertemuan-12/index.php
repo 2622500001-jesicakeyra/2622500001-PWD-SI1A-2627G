@@ -94,6 +94,8 @@ $_SESSION["form_data"] = [
 
 $minat = implode(", ", $minatValid);
 
+$sqlInsert = "INSERT INTO tbl_kontak_2622500001 (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan) VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
+
     header("Location: index.php#contact");
     exit;
 }
