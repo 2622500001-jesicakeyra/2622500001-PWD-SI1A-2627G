@@ -20,15 +20,15 @@ if (!$hasil) {
 
 $errors = [];
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
-$nama = trim((string) ($_POST["nama"] ?? "")); 
-$email = trim((string) ($_POST["email"] ?? "")); 
-$semesterForm = trim((string) ($_POST["semester"] ?? "")); 
-$tanggal = trim((string) ($_POST["tanggal"] ?? ""));
-$jenisPesan = trim((string) ($_POST["jenis_pesan"] ?? '')); 
-$minat = $_POST["minat"] ?? []; 
-$prodi = trim((string) ($_POST["prodi"] ?? "")); 
-$pesan = trim((string) ($_POST["pesan"] ?? ""));  
+$nama = is_string($_POST["nama"] ?? "") ? trim($_POST["nama"]) : "";
+$email = is_string($_POST["email"] ?? "") ? trim($_POST["email"]) : "";
+$semesterForm = is_string($_POST["semester"] ?? "") ? trim($_POST["semester"]) : "";
+$tanggal = is_string($_POST["tanggal"] ?? "") ? trim($_POST["tanggal"]) : "";
+$jenisPesan = is_string($_POST["jenis_pesan"] ?? "") ? trim($_POST["jenis_pesan"]) : "";
+$prodi = is_string($_POST["prodi"] ?? "") ? trim($_POST["prodi"]) : "";
+$pesan = is_string($_POST["pesan"] ?? "") ? trim($_POST["pesan"]) : "";
 
+$minat = $_POST["minat"] ?? [];
 if (!is_array($minat)) {
     $minat = [];
 }
