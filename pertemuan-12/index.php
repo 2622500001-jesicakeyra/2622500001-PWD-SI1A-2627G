@@ -97,7 +97,18 @@ $minat = implode(", ", $minatValid);
 $sqlInsert = "INSERT INTO tbl_kontak_2622500001 (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan) VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
 $stmt = mysqli_prepare($koneksi, $sqlInsert);
 if ($stmt) {
-
+  mysqli_stmt_bind_param(
+    $stmt, 
+    "ssisssss", 
+    $nama, 
+    $email, 
+    $semesterValid, 
+    $tanggal, 
+    $jenisPesan, 
+    $minat, 
+    $prodi, 
+    $pesan
+  );
 } else {
   $_SESSION["form_errors"] = ["Kueri penyimpanan data gagal disiapkan."];
 
