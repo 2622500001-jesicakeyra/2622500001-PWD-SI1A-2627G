@@ -81,13 +81,13 @@ if ($pesan === "" || strlen($pesan) > 300) {
     $errors[] = "Pesan harus diisi dan maksimal 300 karakter.";
 }
 
-$_SESSION["form_data"] = [
+$oldInput = [
     "nama" => $nama,
     "email" => $email,
     "semester" => $semesterForm,
     "tanggal" => $tanggal,
     "jenis_pesan" => $jenisPesan,
-    "minat" => $minat,
+    "minat" => $minatValid,
     "prodi" => $prodi,
     "pesan" => $pesan,
 ];
@@ -128,6 +128,8 @@ if ($stmt) {
   $_SESSION["old_input"] = $oldInput;
   unset($_SESSION["status_validasi"]);
 }
+
+  mysqli_stmt_close($stmt);
 }
 
     header("Location: index.php#contact");

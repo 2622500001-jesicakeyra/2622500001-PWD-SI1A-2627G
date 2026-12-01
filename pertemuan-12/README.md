@@ -12,3 +12,4 @@ menentukan kueri INSERT data kontak P12
 menyiapkan statment INSERT menggunakan mysqil_prepare
 mengikat parameter kueri INSERT menggunakan MySQLi
 menjalankan kueri INSERT menggunakan MySQLi
+menutup statement setelah proses INSERT P12
