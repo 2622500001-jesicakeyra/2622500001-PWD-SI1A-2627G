@@ -2,3 +2,4 @@
 menyalin artefak pertemuan-12 ke pertemuan-13 sebagai baseline
 menambahkan tautan edit pada data kontak P13
 menambahkan penerimaan dan validasi id melalui get
+mengambil satu record menggunakan mysqli prepared statement P13
