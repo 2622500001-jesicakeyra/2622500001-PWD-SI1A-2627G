@@ -1,1 +1,2 @@
 # pertemuan-13
+menyalin artefak pertemuan-12 ke pertemuan-13 sebagai baseline
