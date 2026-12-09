@@ -1,3 +1,4 @@
 # pertemuan-13
 menyalin artefak pertemuan-12 ke pertemuan-13 sebagai baseline
 menambahkan tautan edit pada data kontak P13
+menambahkan penerimaan dan validasi id melalui get
