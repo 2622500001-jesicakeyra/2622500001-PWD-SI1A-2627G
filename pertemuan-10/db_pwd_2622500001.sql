@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: localhost:3306
--- Generation Time: Nov 17, 2026 at 06:00 AM
+-- Generation Time: Dec 09, 2026 at 01:47 PM
 -- Server version: 8.0.30
 -- PHP Version: 7.4.33
 
@@ -44,8 +44,8 @@ CREATE TABLE `tbl_kontak_2622500001` (
 --
 
 INSERT INTO `tbl_kontak_2622500001` (`id`, `nama`, `email`, `semester`, `tanggal`, `jenis_pesan`, `minat`, `prodi`, `pesan`) VALUES
-(123, 'Jesica Keyra Aprillia', '2622500001@mahasiswa.atmaluhur.ac.id', 1, '2026-11-17', 'saran', 'HTML, CSS', 'SI', 'tetap semangat dan teruslah belajar'),
-(321, 'key', 'key@gmail.com', 3, '2026-11-17', 'pertanyaan', 'HTML, CSS', 'TI', 'hihuuu');
+(1, 'Jesica Keyra Aprillia', '2622500001@mahasiswa.atmaluhur.ac.id', 1, '2026-12-09', 'saran', 'HTML, CSS', 'SI', 'holaaa'),
+(2, 'keyra', 'keyra4583@gmail.com', 1, '2026-12-09', 'saran', 'HTML, CSS', 'SI', 'haiiii');
 
 --
 -- Indexes for dumped tables
@@ -56,6 +56,16 @@ INSERT INTO `tbl_kontak_2622500001` (`id`, `nama`, `email`, `semester`, `tanggal
 --
 ALTER TABLE `tbl_kontak_2622500001`
   ADD PRIMARY KEY (`id`);
+
+--
+-- AUTO_INCREMENT for dumped tables
+--
+
+--
+-- AUTO_INCREMENT for table `tbl_kontak_2622500001`
+--
+ALTER TABLE `tbl_kontak_2622500001`
+  MODIFY `id` int NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;

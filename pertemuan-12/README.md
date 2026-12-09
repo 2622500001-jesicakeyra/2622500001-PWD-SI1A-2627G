@@ -13,3 +13,5 @@ menyiapkan statment INSERT menggunakan mysqil_prepare
 mengikat parameter kueri INSERT menggunakan MySQLi
 menjalankan kueri INSERT menggunakan MySQLi
 menutup statement setelah proses INSERT P12
+menguji penyimpanan data dan penanganan INSERT P12
+menerapkan PRG flash message dan old input P12
