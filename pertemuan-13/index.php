@@ -201,6 +201,10 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
           $recordDitemukan = ($dataEdit !== null);
 
           $nilaiForm = $recordDitemukan ? $dataEdit : $oldInput;
+
+          $minatForm = $recordDitemukan
+            ? array_map("trim", explode(",", $dataEdit["minat"]))
+            : ($oldInput["minat"] ?? []);
           
         } else {
           $_SESSION["form_errors"] = [
