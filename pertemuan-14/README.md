@@ -27,3 +27,5 @@ P14.
  
 **Tahap A – Pendahuluan** 
  - Posisi P14: Melanjutkan proses UPDATE dari pemilihan data dan formulir edit pada P13. - Fokus pengembangan: Validasi dan penyimpanan perubahan data. - Status: Ruang lingkup pengembangan telah dipahami. - Perubahan kode: Belum dilakukan pada tahap ini. 
+
+ memeriksa artefak P13 untuk pengembangan P14
