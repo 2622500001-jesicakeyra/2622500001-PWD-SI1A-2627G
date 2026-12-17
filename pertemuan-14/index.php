@@ -88,33 +88,13 @@ if ($idUpdate === false) {
   } 
 }
 
-  $nama = is_string($_POST["nama"] ?? null)
-    ? trim($_POST["nama"])
-    : "";
-  
-  $email = is_string($_POST["email"] ?? null)
-    ? trim($_POST["email"])
-    : "";
-
-  $semesterForm = is_string($_POST["semester"] ?? null)
-    ? trim($_POST["semester"])
-    : "";
-  
-  $tanggal = is_string($_POST["tanggal"] ?? null)
-    ? trim($_POST["tanggal"])
-    : "";
-
-  $jenisPesan = is_string($_POST["jenis_pesan"] ?? null)
-    ? trim($_POST["jenis_pesan"])
-    : "";
-
-  $prodi = is_string($_POST["prodi"] ?? null)
-    ? trim($_POST["prodi"])
-    : "";
-
-  $pesan = is_string($_POST["pesan"] ?? null)
-    ? trim($_POST["pesan"])
-    : "";
+    $nama = is_string($_POST["nama"] ?? null) ? trim($_POST["nama"]) : ""; 
+    $email = is_string($_POST["email"] ?? null) ? trim($_POST["email"]) : ""; 
+    $semesterForm = is_string($_POST["semester"] ?? null) ? trim($_POST["semester"]) : ""; 
+    $tanggal = is_string($_POST["tanggal"] ?? null) ? trim($_POST["tanggal"]) : ""; 
+    $jenisPesan = is_string($_POST["jenis_pesan"] ?? null) ? trim($_POST["jenis_pesan"]) : ""; 
+    $prodi = is_string($_POST["prodi"] ?? null) ? trim($_POST["prodi"]) : ""; 
+    $pesan = is_string($_POST["pesan"] ?? null) ? trim($_POST["pesan"]) : "";
 
     $minatInput = $_POST["minat"] ?? [];
     $minatValid = [];
@@ -126,6 +106,7 @@ if ($idUpdate === false) {
         }
       }
     }
+    $minatValid = array_values(array_unique($minatValid));
 
     if (strlen($nama) < 3 || strlen($nama) > 50) {
       $errors[] = "Nama harus diisi 3 sampai 50 karakter.";
