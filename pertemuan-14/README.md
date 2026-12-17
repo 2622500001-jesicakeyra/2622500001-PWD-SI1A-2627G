@@ -56,3 +56,19 @@ P14.
 **Catatan kendala:** 
  
 [Tidak ada] 
+
+## B.3 Pemeriksaan Basis Data dan Tabel Kontak 
+ - Nama basis data: `db_pwd_nim` - Nama tabel: `tbl_kontak_nim` - Atribut primary key: `id` - Tipe data `id`: `INT` - `AUTO_INCREMENT`: [Ya] - Jumlah record saat pemeriksaan: [4] - Record yang tersedia untuk pengujian: [1, 2, 3, 4] 
+ 
+**Hasil pemeriksaan:** 
+ - Basis data tersedia: [Ya] - Tabel kontak tersedia: [Ya] - Struktur atribut sesuai: [Ya] - Primary key dan `AUTO_INCREMENT` sesuai: [Ya] - Record kontak tersedia : [Ya] 
+ 
+**Catatan hasil pemeriksaan:** 
+ 
+[Berhasil] 
+ 
+**Status pemeriksaan:** [Berhasil] 
+ 
+**Catatan kendala:**
+
+[Tidak ada] 
