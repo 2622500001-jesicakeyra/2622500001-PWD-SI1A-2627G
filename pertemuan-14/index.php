@@ -27,7 +27,7 @@ if (isset($_GET["id"])) {
 );
 
   if ($idValid === false) {
-    $pesanEdit = "ID tidak valid.";
+    $pesanEdit = "ID data tidak valid.";
   } else {
     $sqlEdit = "SELECT * FROM tbl_kontak_2622500001 WHERE id = ?";
     $stmtEdit = mysqli_prepare($koneksi, $sqlEdit);
@@ -424,7 +424,7 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
   <?php elseif (!$modeEdit): ?> 
     <input type="hidden" name="aksi" value="tambah" /> 
   <?php endif; ?> 
-  
+
               <p class="form-feedback" data-form-feedback aria-live="polite"></p>
 
               <div class="form-group">
@@ -490,15 +490,13 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
                   required><?= bersihkan($nilaiForm["pesan"] ?? "") ?></textarea>
               </div>
 
-              <?php if ($modeEdit): ?>
-                <p>
-                  Formulir edit sedang dalam tahap penyajian data.
-                  Penyimpanan perubahan akan diterapkan pada P14.
-                </p>
-              <?php else: ?>
-                  <button type="submit">Kirim</button>
-                  <button type="reset">Batal</button>
-              <?php endif; ?>
+              <?php if ($modeEdit && $recordDitemukan): ?> 
+                <button type="submit">Simpan Perubahan</button> 
+                <a href="index.php#contact">Batal</a> 
+              <?php elseif (!$modeEdit): ?> 
+                <button type="submit">Kirim</button> 
+                <button type="reset">Batal</button> 
+              <?php endif; ?> 
             </form>
 
             <?php if (isset($_GET["id"])): ?>
