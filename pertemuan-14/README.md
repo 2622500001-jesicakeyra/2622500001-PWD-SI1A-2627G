@@ -452,3 +452,19 @@ Kode CREATE P13 tetap dipertahankan: [Ya]
 
 **Catatan kendala:** 
 ["Tidak ada".] 
+
+## I.2 Pengambilan Nilai Masukan dari Session 
+**Hasil pemeriksaan kode:** 
+- Pengambilan `$oldInput`: [Sesuai] 
+- Deklarasi `$hasOldInput`: [Sesuai] 
+- Penghapusan `$_SESSION["old_input"]`: [Sesuai] 
+- Urutan penempatan kode: [Sesuai] 
+
+**Catatan hasil pemeriksaan:** 
+[Berhasil] 
+
+**Status pemeriksaan:** 
+[Sesuai] 
+
+**Catatan kendala:** 
+[Berhasil] 
