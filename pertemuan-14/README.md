@@ -524,3 +524,23 @@ Kode CREATE P13 tetap dipertahankan: [Ya]
 
 **Catatan kendala:** 
 ["Tidak ada".] 
+
+## J.1 Memastikan Pemisahan Aksi Formulir 
+
+**Hasil pemeriksaan formulir tambah:** 
+- Nilai `aksi`: tambah 
+- Primary key: Tidak dikirimkan 
+
+**Hasil pemeriksaan formulir edit:** 
+- Nilai `aksi`: update 
+- Primary key: [2] 
+
+**Hasil pemeriksaan record tidak ditemukan:** 
+- Aksi UPDATE: Tidak dikirimkan 
+- Primary key UPDATE: Tidak dikirimkan
+
+**Catatan hasil pemeriksaan:** 
+[Berhasil] 
+
+**Status:** 
+[Selesai] 
