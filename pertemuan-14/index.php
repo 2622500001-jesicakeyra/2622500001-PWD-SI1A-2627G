@@ -39,6 +39,7 @@ if (isset($_GET["id"])) {
 
       if (!mysqli_stmt_execute($stmtEdit)) {
         $pesanEdit = "Kueri pengambilan data gagal dijalankan.";
+        mysqli_stmt_close($stmtEdit);
       } else {
         $hasilEdit = mysqli_stmt_get_result($stmtEdit);
 
@@ -59,8 +60,6 @@ if (isset($_GET["id"])) {
     }
   }
 }
-
-
 
 $errors = [];
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
@@ -195,7 +194,7 @@ if ($idUpdate === false) {
     } 
   } else { 
     $minat = implode(", ", $minatValid);
-      $sqlInsert = "INSERT INTO tbl_kontak_2622500015
+      $sqlInsert = "INSERT INTO tbl_kontak_2622500001
                 (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
                 VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
 
