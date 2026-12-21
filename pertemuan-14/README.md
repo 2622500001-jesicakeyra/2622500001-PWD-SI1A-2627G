@@ -370,3 +370,21 @@ Kode CREATE P13 tetap dipertahankan: [Ya]
 
 **Status:** 
 [Selesai] 
+
+## H.2 Penentuan Tujuan Redirect 
+ - Variabel pemeriksaan: `$updateGagal` 
+ - Kondisi: Aksi `update` dan terdapat pesan kesalahan. 
+ - Tujuan ketika UPDATE gagal: `index.php?id={id}#contact` 
+ - Tujuan ketika UPDATE berhasil: `index.php#contact` 
+ - Fungsi redirect: `header()` 
+ - Penghentian pemrosesan: `exit` 
+ 
+**Hasil pemeriksaan aktual:** 
+ 
+[Berhasil] 
+ 
+**Status:** [Selesai] 
+ 
+**Catatan kendala:** 
+ 
+["Tidak ada".] 
