@@ -146,12 +146,12 @@ if ($idUpdate === false) {
     if ($stmtCek) { 
         mysqli_stmt_bind_param($stmtCek, "i", $idUpdate); 
  
-    if (mysqli_stmt_execute($stmtCek)) { 
-      $hasilCek = mysqli_stmt_get_result($stmtCek); 
-      $recordAda = $hasilCek && mysqli_num_rows($hasilCek) === 1; 
+      if (mysqli_stmt_execute($stmtCek)) { 
+        $hasilCek = mysqli_stmt_get_result($stmtCek); 
+        $recordAda = $hasilCek && mysqli_num_rows($hasilCek) === 1; 
  
-    if ($hasilCek) mysqli_free_result($hasilCek); 
-  } 
+        if ($hasilCek) mysqli_free_result($hasilCek); 
+      } 
  
   mysqli_stmt_close($stmtCek); 
   }
@@ -179,6 +179,32 @@ if ($idUpdate === false) {
           $idUpdate
         );
 
+      if (mysqli_stmt_execute($stmtUpdate)) { 
+        $_SESSION["status_validasi"] = "Perubahan data berhasil disimpan."; 
+        unset($_SESSION["form_errors"], $_SESSION["old_input"]); 
+      } else { 
+        $_SESSION["form_errors"] = ["Perubahan data gagal disimpan ke database."]; 
+        $_SESSION["old_input"] = $oldInput; 
+      } 
+    
+      mysqli_stmt_close($stmtUpdate); 
+    } else { 
+        $_SESSION["form_errors"] = ["Kueri UPDATE gagal disiapkan."]; 
+        $_SESSION["old_input"] = $oldInput; 
+      } 
+    } 
+  } else { 
+    $minat = implode(", ", $minatValid);
+      $sqlInsert = "INSERT INTO tbl_kontak_2622500015
+                (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
+
+      $stmt = mysqli_prepare($koneksi, $sqlInsert);
+
+      if ($stmt) {
+        mysqli_stmt_bind_param(
+        $stmt,
+        "ssisssss",
         $nama,
         $email,
         $semesterValid,

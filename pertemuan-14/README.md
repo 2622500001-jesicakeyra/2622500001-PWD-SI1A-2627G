@@ -324,3 +324,36 @@ Proses penyimpanan hanya dilanjutkan jika tidak terdapat kesalahan.
 [Berhasil] 
  
 **Status:** [Selesai] 
+
+## G.5 Eksekusi Kueri UPDATE 
+ - Fungsi eksekusi: `mysqli_stmt_execute()` 
+ - Statement: `$stmtUpdate` 
+ - Pesan keberhasilan: `$_SESSION["status_validasi"]` 
+ - Pesan kegagalan: `$_SESSION["form_errors"]` 
+ - Pemertahanan nilai masukan: `$_SESSION["old_input"]` 
+ - Penutupan statement: `mysqli_stmt_close()` 
+ 
+**Hasil pemeriksaan aktual:** 
+[Berhasil.] 
+ 
+**Status:** [Selesai] 
+
+## G.6 Penanganan Hasil dan Kegagalan UPDATE 
+
+**Hasil pemeriksaan kode:** - 
+Record tidak ditemukan atau tidak dapat diperiksa: [Ditangani] - 
+Kueri UPDATE gagal disiapkan: [Ditangani] - 
+Eksekusi UPDATE gagal: [Ditangani] - 
+Eksekusi UPDATE berhasil: [Ditangani] - 
+Nilai masukan dipertahankan ketika gagal: [Ya] - 
+Statement ditutup: [Ya] - 
+Kode CREATE P13 tetap dipertahankan: [Ya] 
+
+**Catatan hasil pemeriksaan:** 
+[Berhasil] 
+
+**Status:** 
+[Selesai] 
+
+**Catatan kendala:** 
+["Tidak ada".] 
