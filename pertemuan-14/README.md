@@ -357,3 +357,16 @@ Kode CREATE P13 tetap dipertahankan: [Ya]
 
 **Catatan kendala:** 
 ["Tidak ada".] 
+
+## H.1 Memahami Pola PRG 14
+ - Metode pengiriman formulir: POST
+ - Metode setelah redirect: GET 
+ - Fungsi redirect: `header()` 
+ - Penghentian pemrosesan: `exit` 
+ - Penyimpanan pesan sementara: Session 
+
+**Hasil pemeriksaan aktual:** 
+[Berhasil] 
+
+**Status:** 
+[Selesai] 
