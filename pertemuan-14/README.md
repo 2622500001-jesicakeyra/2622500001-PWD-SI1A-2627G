@@ -435,3 +435,20 @@ Kode CREATE P13 tetap dipertahankan: [Ya]
 
 **Catatan kendala:** 
 ["Tidak ada".] 
+
+## I.1 Penyimpanan Nilai Masukan ke Session 
+
+**Hasil pemeriksaan kode:** 
+- Validasi gagal: [Tersedia] 
+- Record tidak ditemukan: [Tersedia] 
+- Kueri UPDATE gagal disiapkan: [Tersedia] 
+- Eksekusi UPDATE gagal: [Tersedia] 
+
+**Catatan hasil pemeriksaan:** 
+[Berhasil] 
+
+**Status pemeriksaan:** 
+[Sesuai] 
+
+**Catatan kendala:** 
+["Tidak ada".] 
