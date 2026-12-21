@@ -135,12 +135,11 @@ if ($idUpdate === false) {
     ];
 
     if (count($errors) > 0) {
-
       $_SESSION["form_errors"] = $errors;
       $_SESSION["old_input"] = $oldInput;
       unset($_SESSION["status_validasi"]);
-    
-    } else {
+    } elseif ($aksiForm === "update") { 
+    } else { 
       $minat = implode(", ", $minatValid);
       $sqlInsert = "INSERT INTO tbl_kontak_2622500001
                 (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
