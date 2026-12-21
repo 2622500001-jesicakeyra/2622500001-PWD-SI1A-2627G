@@ -402,3 +402,19 @@ Kode CREATE P13 tetap dipertahankan: [Ya]
 
 **Status:** 
 [Selesai] 
+
+## H.4 Penampilan Flash Message 
+
+- Variabel pesan kesalahan: `$errors` 
+- Variabel pesan keberhasilan: `$statusValidasi` 
+- Tampilan pesan kesalahan: `formfeedbackerror` 
+- Tampilan pesan keberhasilan: `form-feedback-success` 
+- Fungsi penanganan keluaran: `bersihkan()` 
+
+**Hasil pemeriksaan aktual:** 
+- Pesan kesalahan: [Tersedia] 
+- Pesan keberhasilan: [Tersedia] 
+- Posisi pesan: [Sebelum formulir] 
+
+**Status:** 
+[Selesai] 
