@@ -312,3 +312,15 @@ Proses penyimpanan hanya dilanjutkan jika tidak terdapat kesalahan.
 [Berhasil] 
 
 **Status:** [Selesai] 
+
+## G.4 Pengikatan Parameter UPDATE 
+ - Fungsi: `mysqli_stmt_bind_param()` 
+ - Statement: `$stmtUpdate` 
+ - String tipe: `ssisssssi` 
+ - Jumlah parameter: 9 
+ - Primary key: `$idUpdate` 
+ 
+**Hasil pemeriksaan aktual:** 
+[Berhasil] 
+ 
+**Status:** [Selesai] 
