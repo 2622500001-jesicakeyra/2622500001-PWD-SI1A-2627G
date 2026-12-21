@@ -577,3 +577,26 @@ Kode CREATE P13 tetap dipertahankan: [Ya]
 [Berhasil] 
 
 **Status:** [Selesai] 
+
+## J.4 Memverifikasi Hasil UPDATE melalui READ 
+ 
+**Data record yang diuji:** 
+ - ID record: [2] 
+ - Nama sebelum UPDATE: [keyy] 
+ - Nama setelah UPDATE: [keyra] 
+ 
+**Hasil pengujian:** 
+ - Proses UPDATE: [Berhasil] 
+ - Pesan keberhasilan: [Ditampilkan] 
+ - Data terbaru pada READ: [Ditampilkan] 
+ - Kesesuaian data hasil READ: [Sesuai] 
+ 
+**Catatan hasil pengujian:** 
+ 
+[Berhasil] 
+ 
+**Status:** [Berhasil] 
+ 
+**Catatan kendala:** 
+ 
+["Tidak ada".] 
