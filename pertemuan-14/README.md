@@ -483,3 +483,26 @@ Kode CREATE P13 tetap dipertahankan: [Ya]
 
 **Catatan kendala:** 
 ["Tidak ada".] 
+
+## I.4 Pengujian Pemertahanan Nilai Formulir 
+**Data record yang diuji:**
+- ID record: [Isi ID record] 
+- Nama: [Isi nama record] 
+
+**Hasil pengujian:** 
+| Elemen formulir      | Hasil tampilan        | 
+| -------------------- | --------------------- | 
+| Nama                 | [      Sesuai       ] | 
+| Email                | [      Sesuai       ] |
+| Semester             | [      Sesuai       ] |
+| Tanggal              | [      Sesuai       ] | 
+| Radio jenis pesan    | [      Sesuai       ] | 
+| Checkbox minat       | [      Sesuai       ] | 
+| Select program studi | [      Sesuai       ] | 
+| Pesan                | [      Sesuai       ] | 
+
+**Status pengujian:** 
+[Berhasil] 
+
+**Catatan kendala:** 
+["Tidak ada".] 
