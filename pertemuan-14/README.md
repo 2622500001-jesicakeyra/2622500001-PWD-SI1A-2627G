@@ -388,3 +388,17 @@ Kode CREATE P13 tetap dipertahankan: [Ya]
 **Catatan kendala:** 
  
 ["Tidak ada".] 
+
+## H.3 Pemertahanan Konteks Edit 
+
+**Hasil pemeriksaan kode:** 
+ - Kondisi kegagalan UPDATE: [Sesuai/Belum sesuai] 
+ - Primary key disertakan pada tujuan redirect ketika gagal: [Ya/Tidak] 
+ - Tujuan redirect ketika gagal: `index.php?id={id}#contact` 
+ - Tujuan redirect ketika berhasil: `index.php#contact` 
+
+**Catatan hasil pemeriksaan:** 
+[Berhasil] 
+
+**Status:** 
+[Selesai] 
