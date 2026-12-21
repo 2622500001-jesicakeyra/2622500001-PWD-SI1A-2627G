@@ -289,3 +289,26 @@ Proses penyimpanan hanya dilanjutkan jika tidak terdapat kesalahan.
 **Catatan kendala:** 
  
 ["Tidak ada".] 
+
+## G.2 Penyusunan Kueri UPDATE 
+ - Nama tabel: `tbl_kontak_nim` 
+ - Variabel kueri: `$sqlUpdate` 
+ - Jumlah atribut yang diperbarui: 8 
+ - Kondisi record: `WHERE id = ?` 
+ - Penggabungan pilihan minat: `implode(", ", $minatValid)` 
+
+**Hasil pemeriksaan aktual:** 
+[Berhasil] 
+ 
+**Status:** [Selesai]
+
+## G.3 Persiapan Kueri UPDATE 
+ - Fungsi: `mysqli_prepare()` 
+ - Koneksi: `$koneksi` 
+ - Kueri: `$sqlUpdate` 
+ - Variabel statement: `$stmtUpdate` 
+ 
+**Hasil pemeriksaan aktual:** 
+[Berhasil] 
+
+**Status:** [Selesai] 

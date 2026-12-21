@@ -154,13 +154,15 @@ if ($idUpdate === false) {
   } 
  
   mysqli_stmt_close($stmtCek); 
+  }
+
+    if (!$recordAda) { 
+      $_SESSION["form_errors"] = ["Data yang akan diubah tidak ditemukan atau tidak dapat diperiksa."]; 
+      $_SESSION["old_input"] = $oldInput; 
     } else { 
       $minat = implode(", ", $minatValid);
-      $sqlInsert = "INSERT INTO tbl_kontak_2622500001
-                (nama, email, semester, tanggal, jenis_pesan, minat, prodi, pesan)
-                VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
-    
-      $stmt = mysqli_prepare($koneksi, $sqlInsert);
+      $sqlUpdate = "UPDATE tbl_kontak_2622500001 SET nama = ?, email = ?, semester = ?, tanggal = ?, jenis_pesan = ?, minat = ?, prodi = ?, pesan = ? WHERE id = ?"; 
+      $stmtUpdate = mysqli_prepare($koneksi, $sqlUpdate);
 
       if ($stmt) {
         mysqli_stmt_bind_param(
