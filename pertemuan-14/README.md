@@ -506,3 +506,21 @@ Kode CREATE P13 tetap dipertahankan: [Ya]
 
 **Catatan kendala:** 
 ["Tidak ada".] 
+
+## I.5 Pengujian Primary Key dan Record Tidak Ditemukan 
+**Hasil pengujian primary key tidak valid:** 
+- ID yang diuji: [2, -90, 0, 7] 
+- Pesan kesalahan: [Ditampilkan] 
+- Formulir: [Tidak diblokir] 
+
+**Hasil pengujian record tidak ditemukan:** 
+- ID yang diuji: [-90, 0, 7] 
+- Pesan kesalahan: [Ditampilkan] 
+- Formulir edit: [Ditampilkan] 
+- Tombol Simpan Perubahan: [Ditampilkan] 
+
+**Status pengujian:** 
+[Berhasil] 
+
+**Catatan kendala:** 
+["Tidak ada".] 
