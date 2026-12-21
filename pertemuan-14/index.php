@@ -267,8 +267,8 @@ unset($_SESSION["blokir_form"]);
 $modeEdit = isset($_GET["id"]);
 $recordDitemukan = ($dataEdit !== null);
 
-$nilaiForm = $recordDitemukan ? $dataEdit : $oldInput;
-$minatForm = $recordDitemukan
+$nilaiForm = ($recordDitemukan && !$hasOldInput) ? $dataEdit : $oldInput;
+$minatForm = ($recordDitemukan && !$hasOldInput) 
 ? array_map("trim", explode(",", $dataEdit["minat"]))
 : ($oldInput["minat"] ?? []);
 
