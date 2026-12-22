@@ -82,7 +82,7 @@ if ($aksiForm === "hapus") {
     $_SESSION["form_errors"] = ["ID data tidak valid. Penghapusan tidak dapat dilakukan."]; 
      unset($_SESSION["status_validasi"], $_SESSION["old_input"]); 
   } else { 
-    $sqlDelete = "DELETE FROM tbl_kontak_nim WHERE id = ?"; 
+    $sqlDelete = "DELETE FROM tbl_kontak_2622500001 WHERE id = ?"; 
     $stmtDelete = mysqli_prepare($koneksi, $sqlDelete); 
  
     if (!$stmtDelete) { 
@@ -103,7 +103,7 @@ if ($aksiForm === "hapus") {
         $_SESSION["form_errors"] = ["Penghapusan data gagal dijalankan."]; 
         unset($_SESSION["status_validasi"], $_SESSION["old_input"]); 
       } 
-      
+
     mysqli_stmt_close($stmtDelete);
   }
 }
@@ -585,7 +585,16 @@ $teknologiWeb = ["HTML", "CSS", "JavaScript", "PHP", "MySQL"];
               <?php if (count($dataKontak) > 0): ?>
               <?php foreach ($dataKontak as $data): ?>
               <section>
-                <p><a href="index.php?id=<?= bersihkan($data["id"]); ?>#contact">Edit</a></p>
+                <div class="aksi-data"> 
+                  <a class="btn-edit" href="index.php?id=<?= bersihkan($data["id"]); ?>#contact">Edit</a> 
+            
+                  <form action="index.php" method="post" 
+                    onsubmit="return confirm('Apakah Anda yakin ingin menghapus data ini?');"> 
+                    <input type="hidden" name="aksi" value="hapus" /> 
+                    <input type="hidden" name="id" value="<?= bersihkan($data["id"]); ?>" /> 
+                    <button class="btn-delete" type="submit">Delete</button> 
+                  </form> 
+                </div> 
                 <p><strong>ID:</strong> <?= bersihkan($data["id"]); ?></p>
                 <p><strong>Nama:</strong> <?= bersihkan($data["nama"]); ?></p>
                 <p><strong>Email:</strong> <?= bersihkan($data["email"]); ?></p>
